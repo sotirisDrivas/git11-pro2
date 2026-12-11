@@ -1,0 +1,19 @@
+package gr.aueb.cf;
+
+public class Main {
+
+    public static void main(String[] args) {
+        int a= 5;
+        int b = 19;
+        int sum = 0;
+    }
+
+    public static int sum(int a, int b) {
+        return  a + b;
+    }
+
+    public static  int sub(int a, int b) {
+        return  a - b;
+    }
+
+}
